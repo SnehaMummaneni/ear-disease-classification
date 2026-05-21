@@ -1,0 +1,18 @@
+# Dataset — too large
+data/new_data/
+data/new_data_processed/
+data/new_data_processed_v2/
+
+# Model weights — use GitHub Releases instead
+*.pt
+*.hef
+*.onnx
+*.pth
+
+# Preprocessed/augmented images
+*_aug*.jpg
+*_base*.jpg
+*.cache
+
+# Colab specific
+*.ipynb_checkpoints/

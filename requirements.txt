@@ -1,0 +1,15 @@
+ultralytics==8.4.41
+opencv-python-headless
+albumentations
+numpy
+matplotlib
+seaborn
+scikit-learn
+torch
+torchvision
+tqdm
+pandas
+Pillow
+sounddevice
+scipy
+RPi.GPIO

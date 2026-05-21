@@ -1,0 +1,35 @@
+# Model config
+model: yolo11n-cls.pt
+img_size: 224
+batch_size: 64
+epochs: 50
+patience: 10
+optimizer: AdamW
+lr0: 0.001
+dropout: 0.2
+
+# Preprocessing
+clahe_clip_limit: 2.0
+clahe_tile_grid: [8, 8]
+gamma: 1.1
+green_boost: 1.08
+sharpen_strength: 0.6
+
+# Augmentation
+aug_per_image: 4
+brightness_limit: 0.12
+contrast_limit: 0.12
+
+# Classes
+classes:
+  - Acute Otitis Media
+  - Cerumen Impaction
+  - Chronic Otitis Media
+  - Myringosclerosis
+  - Normal
+
+# Results
+cv_mean_accuracy: 99.80
+cv_std: 0.27
+test_accuracy: 100.0
+auc_roc: 1.000

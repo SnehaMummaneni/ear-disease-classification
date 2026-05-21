@@ -1,0 +1,11 @@
+                      precision    recall  f1-score   support
+
+  Acute Otitis Media     1.0000    1.0000    1.0000        49
+   Cerumen Impaction     1.0000    1.0000    1.0000        63
+Chronic Otitis Media     1.0000    1.0000    1.0000        64
+    Myringosclerosis     1.0000    1.0000    1.0000        59
+              Normal     1.0000    1.0000    1.0000        57
+
+            accuracy                         1.0000       292
+           macro avg     1.0000    1.0000    1.0000       292
+        weighted avg     1.0000    1.0000    1.0000       292
